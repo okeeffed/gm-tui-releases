@@ -1,8 +1,8 @@
 {
-  "version": "8",
+  "version": "11",
   "sha256": {
-    "gm-tui-blood-darwin-arm64.tar.xz": "340ad9c30c47603a2767ab0d4e1626ccb5fa4e00194ff84b9c24cdc3198d93fa",
-    "gm-tui-blood-linux-arm64.tar.xz": "06ea56ce55b8fb7181dc190a1fc067402c93639d1ba1892b47923f92c6aa9473",
-    "gm-tui-blood-linux-x64.tar.xz": "f01bab59b4760b2d345c30efdb8ff97086923aa9d63d0aeb14c8af0bd96ab3a0"
+    "gm-tui-blood-darwin-arm64.tar.xz": "2dc25470d8be7d98368bc4f1c3cd089ca2e695e13f317a868305f1586ad4d79d",
+    "gm-tui-blood-linux-arm64.tar.xz": "7282847c08570525c9685f9268a36292e3f59b96a81933a125a9134b667c9507",
+    "gm-tui-blood-linux-x64.tar.xz": "b409f8aaefd60b647caaaa2fcbb4cc16ba6ac6d7a6cedffc48ce7b1c6d043b88"
   }
 }
